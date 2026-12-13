@@ -13675,7 +13675,7 @@ const QUESTIONS = [
       "at this time tomorrow"
     ],
     "vi": "Vào giờ này ngày mai, đoàn đại biểu sẽ đang tham quan nhà máy mới ở Bình Dương."
-  }
+  },
   {
     "id": 1094,
     "sentence": "They ______ (explore) potential partnership opportunities next quarter.",

@@ -1,4 +1,4 @@
-const QUESTIONS = [
+[
   {
     "id": 1,
     "sentence": "She ______ (pass) all her exams.",
@@ -15117,4 +15117,4 @@ const QUESTIONS = [
     ],
     "vi": "Chúng tôi sẽ đã đi mười hai giờ tính đến lúc đến nơi."
   }
-];
+]

@@ -1,0 +1,630 @@
+[
+  {
+    "id": 1001,
+    "sentence": "The train arrives ______ 7:30 every morning.",
+    "answer": "at",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'at' trước giờ giấc cụ thể (7:30, noon, midnight).",
+    "signals": [
+      "7:30 every morning"
+    ],
+    "vi": "Tàu đến lúc 7:30 mỗi sáng."
+  },
+  {
+    "id": 1002,
+    "sentence": "Our final exam takes place ______ Friday morning.",
+    "answer": "on",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'on' trước ngày trong tuần hoặc buổi của một ngày cụ thể (on Friday morning).",
+    "signals": [
+      "Friday morning"
+    ],
+    "vi": "Kỳ thi cuối kỳ của chúng tôi diễn ra vào sáng thứ Sáu."
+  },
+  {
+    "id": 1003,
+    "sentence": "Cherry blossoms bloom ______ April in that region.",
+    "answer": "in",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'in' trước tháng, năm, mùa hoặc khoảng thời gian dài (in April, in 2026, in spring).",
+    "signals": [
+      "April"
+    ],
+    "vi": "Hoa anh đào nở vào tháng Tư ở vùng đó."
+  },
+  {
+    "id": 1004,
+    "sentence": "She has lived in this town ______ 2018.",
+    "answer": "since",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'since' để chỉ mốc thời gian bắt đầu hành động kéo dài đến hiện tại.",
+    "signals": [
+      "2018"
+    ],
+    "vi": "Cô ấy đã sống ở thị trấn này từ năm 2018."
+  },
+  {
+    "id": 1005,
+    "sentence": "We waited at the bus stop ______ forty minutes.",
+    "answer": "for",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'for' để chỉ khoảng thời gian kéo dài (for forty minutes, for two years).",
+    "signals": [
+      "forty minutes"
+    ],
+    "vi": "Chúng tôi đã đợi ở trạm xe buýt suốt bốn mươi phút."
+  },
+  {
+    "id": 1006,
+    "sentence": "Please submit your report ______ 5 PM tomorrow.",
+    "answer": "by",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'by' mang nghĩa 'trước hoặc chậm nhất là vào lúc' một mốc thời gian.",
+    "signals": [
+      "5 PM tomorrow"
+    ],
+    "vi": "Vui lòng nộp báo cáo của bạn trước 5 giờ chiều ngày mai."
+  },
+  {
+    "id": 1007,
+    "sentence": "Stay here ______ I come back from the market.",
+    "answer": "until",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'until' (hoặc 'till') mang nghĩa 'cho đến khi' một sự việc xảy ra.",
+    "signals": [
+      "I come back"
+    ],
+    "vi": "Hãy ở đây cho đến khi tôi từ chợ quay lại."
+  },
+  {
+    "id": 1008,
+    "sentence": "Everyone fell asleep ______ the long lecture.",
+    "answer": "during",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'during' + danh từ chỉ sự kiện/khoảng thời gian để diễn tả sự việc xảy ra trong suốt giai đoạn đó.",
+    "signals": [
+      "the long lecture"
+    ],
+    "vi": "Mọi người đều thiếp đi trong suốt buổi giảng dài."
+  },
+  {
+    "id": 1009,
+    "sentence": "Wash your hands ______ eating dinner.",
+    "answer": "before",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'before' để chỉ thời điểm trước một hành động hoặc sự kiện khác.",
+    "signals": [
+      "eating dinner"
+    ],
+    "vi": "Hãy rửa tay trước khi ăn tối."
+  },
+  {
+    "id": 1010,
+    "sentence": "We went for a walk ______ the rain stopped.",
+    "answer": "after",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'after' để chỉ thời điểm sau khi một hành động hoặc sự kiện kết thúc.",
+    "signals": [
+      "the rain stopped"
+    ],
+    "vi": "Chúng tôi đi dạo sau khi trời tạnh mưa."
+  },
+  {
+    "id": 1011,
+    "sentence": "There is a small cafe ______ the corner of the street.",
+    "answer": "at",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'at' cho điểm vị trí cụ thể như ngã tư, góc phố, cửa ra vào, trạm xe.",
+    "signals": [
+      "the corner of the street"
+    ],
+    "vi": "Có một quán cà phê nhỏ ở góc phố."
+  },
+  {
+    "id": 1012,
+    "sentence": "The keys are ______ my jacket pocket.",
+    "answer": "in",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'in' khi vật/người nằm bên trong một không gian có giới hạn (túi áo, phòng, hộp, thành phố).",
+    "signals": [
+      "my jacket pocket"
+    ],
+    "vi": "Chìa khóa nằm trong túi áo khoác của tôi."
+  },
+  {
+    "id": 1013,
+    "sentence": "She left the documents ______ the desk.",
+    "answer": "on",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'on' khi vật tiếp xúc trên bề mặt (mặt bàn, sàn nhà, tường).",
+    "signals": [
+      "the desk"
+    ],
+    "vi": "Cô ấy để tài liệu trên bàn làm việc."
+  },
+  {
+    "id": 1014,
+    "sentence": "The cat is hiding ______ the bed.",
+    "answer": "under",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'under' mang nghĩa 'ở dưới' (thường có thể chạm tới hoặc bị che khuất một phần).",
+    "signals": [
+      "the bed"
+    ],
+    "vi": "Con mèo đang trốn ở dưới gầm giường."
+  },
+  {
+    "id": 1015,
+    "sentence": "A lamp hangs directly ______ the dining table.",
+    "answer": "above",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'above' để chỉ vị trí cao hơn so với một mốc/vật khác mà không nhất thiết nằm ngay thẳng đứng.",
+    "signals": [
+      "the dining table"
+    ],
+    "vi": "Một chiếc đèn treo cao phía trên bàn ăn."
+  },
+  {
+    "id": 1016,
+    "sentence": "The post office is right ______ the bank and the bakery.",
+    "answer": "between",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'between' khi nói về vị trí ở giữa hai người hoặc hai vật cụ thể.",
+    "signals": [
+      "the bank and the bakery"
+    ],
+    "vi": "Bưu điện nằm ngay giữa ngân hàng và tiệm bánh."
+  },
+  {
+    "id": 1017,
+    "sentence": "The cabin is hidden ______ the tall pine trees.",
+    "answer": "among",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'among' khi nói về vị trí nằm giữa một nhóm hoặc tập hợp từ ba vật/người trở lên.",
+    "signals": [
+      "the tall pine trees"
+    ],
+    "vi": "Căn nhà gỗ ẩn mình giữa những hàng thông cao."
+  },
+  {
+    "id": 1018,
+    "sentence": "There is a large parking lot ______ the building.",
+    "answer": "behind",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'behind' mang nghĩa 'ở phía sau'.",
+    "signals": [
+      "the building"
+    ],
+    "vi": "Có một bãi đỗ xe rộng ở phía sau tòa nhà."
+  },
+  {
+    "id": 1019,
+    "sentence": "A bus stop is located right ______ the school gate.",
+    "answer": "outside",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'outside' mang nghĩa 'ở bên ngoài' một khu vực/tòa nhà.",
+    "signals": [
+      "the school gate"
+    ],
+    "vi": "Một trạm xe buýt nằm ngay bên ngoài cổng trường."
+  },
+  {
+    "id": 1020,
+    "sentence": "The storage room is ______ the basement.",
+    "answer": "inside",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'inside' mang nghĩa 'ở bên trong' một không gian khép kín.",
+    "signals": [
+      "the basement"
+    ],
+    "vi": "Nhà kho nằm ở bên trong tầng hầm."
+  },
+  {
+    "id": 1021,
+    "sentence": "They walked ______ the library to return the books.",
+    "answer": "to",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'to' để chỉ đích đến của sự di chuyển.",
+    "signals": [
+      "walked",
+      "the library"
+    ],
+    "vi": "Họ đi bộ đến thư viện để trả sách."
+  },
+  {
+    "id": 1022,
+    "sentence": "He poured hot tea ______ the ceramic cup.",
+    "answer": "into",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'into' để diễn tả chuyển động đi từ ngoài vào trong một vật chứa.",
+    "signals": [
+      "poured",
+      "the ceramic cup"
+    ],
+    "vi": "Anh ấy rót trà nóng vào chiếc tách gốm."
+  },
+  {
+    "id": 1023,
+    "sentence": "The hiker stepped ______ a flat rock to cross the stream.",
+    "answer": "onto",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'onto' để diễn tả chuyển động hướng lên trên bề mặt của một vật.",
+    "signals": [
+      "stepped",
+      "a flat rock"
+    ],
+    "vi": "Người leo núi bước lên một tảng đá phẳng để băng qua suối."
+  },
+  {
+    "id": 1024,
+    "sentence": "The tourists flew home ______ Singapore.",
+    "answer": "from",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'from' để chỉ điểm xuất phát của sự di chuyển.",
+    "signals": [
+      "flew home",
+      "Singapore"
+    ],
+    "vi": "Các du khách bay về nhà từ Singapore."
+  },
+  {
+    "id": 1025,
+    "sentence": "Sunlight filtered ______ the thick leaves of the tree.",
+    "answer": "through",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'through' để diễn tả chuyển động xuyên qua một không gian 3 chiều hoặc vật cản.",
+    "signals": [
+      "filtered",
+      "the thick leaves"
+    ],
+    "vi": "Ánh nắng xuyên qua những tán lá rậm của cây."
+  },
+  {
+    "id": 1026,
+    "sentence": "Be careful when walking ______ the busy avenue.",
+    "answer": "across",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'across' để diễn tả chuyển động đi từ bên này sang bên kia một bề mặt/con đường.",
+    "signals": [
+      "walking",
+      "the busy avenue"
+    ],
+    "vi": "Hãy cẩn thận khi đi băng qua đại lộ đông đúc."
+  },
+  {
+    "id": 1027,
+    "sentence": "We jogged ______ the river early in the morning.",
+    "answer": "along",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'along' mang nghĩa 'dọc theo' chiều dài của con đường, bờ sông, hàng cây.",
+    "signals": [
+      "jogged",
+      "the river"
+    ],
+    "vi": "Chúng tôi chạy bộ dọc theo bờ sông vào sáng sớm."
+  },
+  {
+    "id": 1028,
+    "sentence": "The dog ran ______ the garden when the gate opened.",
+    "answer": "towards",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'towards' (hoặc 'toward') để chỉ hướng di chuyển về phía nào đó.",
+    "signals": [
+      "ran",
+      "the garden"
+    ],
+    "vi": "Con chó chạy về phía khu vườn khi cổng mở."
+  },
+  {
+    "id": 1029,
+    "sentence": "Please walk ______ the stairs carefully; they are slippery.",
+    "answer": "down",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'down' để chỉ chuyển động đi xuống thấp hơn.",
+    "signals": [
+      "walk",
+      "the stairs",
+      "slippery"
+    ],
+    "vi": "Vui lòng bước xuống cầu thang cẩn thận vì chúng đang trơn."
+  },
+  {
+    "id": 1030,
+    "sentence": "She climbed ______ the ladder to reach the top shelf.",
+    "answer": "up",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'up' để chỉ chuyển động đi lên cao hơn.",
+    "signals": [
+      "climbed",
+      "the ladder"
+    ],
+    "vi": "Cô ấy trèo lên thang để với tới kệ trên cùng."
+  },
+  {
+    "id": 1031,
+    "sentence": "We usually commute to work ______ train.",
+    "answer": "by",
+    "blanks": 1,
+    "category": "Method & Instrument",
+    "explanation": "Dùng 'by' + phương tiện giao thông/liên lạc không có mạo từ đứng trước (by train, by bus, by email).",
+    "signals": [
+      "commute",
+      "train"
+    ],
+    "vi": "Chúng tôi thường đi làm bằng tàu hỏa."
+  },
+  {
+    "id": 1032,
+    "sentence": "He opened the parcel ______ a pair of scissors.",
+    "answer": "with",
+    "blanks": 1,
+    "category": "Method & Instrument",
+    "explanation": "Dùng 'with' khi nói về công cụ, dụng cụ hoặc bộ phận cơ thể dùng để thực hiện hành động.",
+    "signals": [
+      "opened",
+      "a pair of scissors"
+    ],
+    "vi": "Anh ấy mở bưu kiện bằng một chiếc kéo."
+  },
+  {
+    "id": 1033,
+    "sentence": "She left the house ______ taking her umbrella.",
+    "answer": "without",
+    "blanks": 1,
+    "category": "Method & Instrument",
+    "explanation": "Dùng 'without' mang nghĩa 'không có, không kèm theo'.",
+    "signals": [
+      "taking her umbrella"
+    ],
+    "vi": "Cô ấy rời khỏi nhà mà không mang theo ô."
+  },
+  {
+    "id": 1034,
+    "sentence": "The message was sent ______ satellite link.",
+    "answer": "via",
+    "blanks": 1,
+    "category": "Method & Instrument",
+    "explanation": "Dùng 'via' mang nghĩa 'thông qua, bằng đường/kênh trung gian'.",
+    "signals": [
+      "sent",
+      "satellite link"
+    ],
+    "vi": "Thông điệp đã được gửi qua đường truyền vệ tinh."
+  },
+  {
+    "id": 1035,
+    "sentence": "The old printer still works ______ a charm.",
+    "answer": "like",
+    "blanks": 1,
+    "category": "Method & Instrument",
+    "explanation": "Dùng 'like' để so sánh cách thức/trạng thái ('như là').",
+    "signals": [
+      "works",
+      "a charm"
+    ],
+    "vi": "Chiếc máy in cũ vẫn hoạt động trơn tru như mơ."
+  },
+  {
+    "id": 1036,
+    "sentence": "The flight was delayed ______ heavy fog.",
+    "answer": "for",
+    "blanks": 1,
+    "category": "Cause & Purpose",
+    "explanation": "Dùng 'for' để chỉ lý do hoặc mục đích (delayed for + nguyên nhân/khoảng thời gian).",
+    "signals": [
+      "delayed",
+      "heavy fog"
+    ],
+    "vi": "Chuyến bay bị hoãn vì sương mù dày đặc."
+  },
+  {
+    "id": 1037,
+    "sentence": "This wooden frame is made ______ recycled oak.",
+    "answer": "from",
+    "blanks": 1,
+    "category": "Cause & Purpose",
+    "explanation": "Dùng 'made from' khi chất liệu gốc đã trải qua biến đổi/chế biến để tạo thành sản phẩm.",
+    "signals": [
+      "made",
+      "recycled oak"
+    ],
+    "vi": "Chiếc khung gỗ này được làm từ gỗ sồi tái chế."
+  },
+  {
+    "id": 1038,
+    "sentence": "This bowl is made ______ ceramic.",
+    "answer": "of",
+    "blanks": 1,
+    "category": "Cause & Purpose",
+    "explanation": "Dùng 'made of' khi vẫn nhận ra chất liệu cấu thành ban đầu của vật.",
+    "signals": [
+      "made",
+      "ceramic"
+    ],
+    "vi": "Chiếc bát này được làm bằng gốm."
+  },
+  {
+    "id": 1039,
+    "sentence": "This table belongs ______ my grandfather.",
+    "answer": "to",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'belong to someone' mang nghĩa 'thuộc về ai đó'.",
+    "signals": [
+      "belongs",
+      "my grandfather"
+    ],
+    "vi": "Chiếc bàn này thuộc về ông nội của tôi."
+  },
+  {
+    "id": 1040,
+    "sentence": "She is very good ______ designing layout posters.",
+    "answer": "at",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'be good at + N/V-ing' mang nghĩa 'giỏi về việc gì'.",
+    "signals": [
+      "good",
+      "designing"
+    ],
+    "vi": "Cô ấy rất giỏi thiết kế áp phích dàn trang."
+  },
+  {
+    "id": 1041,
+    "sentence": "Are you interested ______ joining our study group?",
+    "answer": "in",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'be interested in + N/V-ing' mang nghĩa 'hứng thú với việc gì'.",
+    "signals": [
+      "interested",
+      "joining"
+    ],
+    "vi": "Bạn có hứng thú tham gia nhóm học của chúng tôi không?"
+  },
+  {
+    "id": 1042,
+    "sentence": "Our delivery schedule depends ______ the weather.",
+    "answer": "on",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'depend on' mang nghĩa 'phụ thuộc vào'.",
+    "signals": [
+      "depends",
+      "the weather"
+    ],
+    "vi": "Lịch giao hàng của chúng tôi phụ thuộc vào thời tiết."
+  },
+  {
+    "id": 1043,
+    "sentence": "Who is responsible ______ checking the print quality?",
+    "answer": "for",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'be responsible for + N/V-ing' mang nghĩa 'chịu trách nhiệm về việc gì'.",
+    "signals": [
+      "responsible",
+      "checking"
+    ],
+    "vi": "Ai là người chịu trách nhiệm kiểm tra chất lượng bản in?"
+  },
+  {
+    "id": 1044,
+    "sentence": "The teacher explained the grammar rule ______ the students.",
+    "answer": "to",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Dùng 'explain something to someone' (giải thích điều gì cho ai).",
+    "signals": [
+      "explained",
+      "the students"
+    ],
+    "vi": "Giáo viên đã giải thích quy tắc ngữ pháp cho học sinh."
+  },
+  {
+    "id": 1045,
+    "sentence": "Don't worry ______ minor mistakes while practicing.",
+    "answer": "about",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'worry about' mang nghĩa 'lo lắng về điều gì'.",
+    "signals": [
+      "worry",
+      "minor mistakes"
+    ],
+    "vi": "Đừng lo lắng về những lỗi nhỏ khi đang luyện tập."
+  },
+  {
+    "id": 1046,
+    "sentence": "The shop is closed ______ Sundays.",
+    "answer": "on",
+    "blanks": 1,
+    "category": "Time",
+    "explanation": "Dùng 'on' trước các ngày trong tuần (on Sundays, on Mondays).",
+    "signals": [
+      "Sundays"
+    ],
+    "vi": "Cửa hàng đóng cửa vào các ngày Chủ nhật."
+  },
+  {
+    "id": 1047,
+    "sentence": "Please put the finished flyers ______ that box.",
+    "answer": "in",
+    "blanks": 1,
+    "category": "Direction",
+    "explanation": "Dùng 'in' (hoặc 'into') để chỉ vị trí/điểm đặt bên trong chiếc hộp.",
+    "signals": [
+      "put",
+      "that box"
+    ],
+    "vi": "Vui lòng đặt những tờ rơi đã hoàn thành vào trong chiếc hộp đó."
+  },
+  {
+    "id": 1048,
+    "sentence": "There is a notice board ______ the wall near the door.",
+    "answer": "on",
+    "blanks": 1,
+    "category": "Place",
+    "explanation": "Dùng 'on' khi vật gắn/treo trên bề mặt tường (on the wall).",
+    "signals": [
+      "the wall"
+    ],
+    "vi": "Có một bảng thông báo trên bức tường gần cửa ra vào."
+  },
+  {
+    "id": 1049,
+    "sentence": "He apologized ______ being late for the meeting.",
+    "answer": "for",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'apologize to someone for something/V-ing' mang nghĩa 'xin lỗi vì điều gì'.",
+    "signals": [
+      "apologized",
+      "being late"
+    ],
+    "vi": "Anh ấy đã xin lỗi vì đến muộn trong cuộc họp."
+  },
+  {
+    "id": 1050,
+    "sentence": "We are looking forward ______ starting the new course.",
+    "answer": "to",
+    "blanks": 1,
+    "category": "Possession & Relation",
+    "explanation": "Cụm cố định 'look forward to + N/V-ing' mang nghĩa 'mong chờ điều gì'.",
+    "signals": [
+      "looking forward",
+      "starting"
+    ],
+    "vi": "Chúng tôi đang mong chờ bắt đầu khóa học mới."
+  }
+]
